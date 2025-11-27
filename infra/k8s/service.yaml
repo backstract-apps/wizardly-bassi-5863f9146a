@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: wizardly-bassi-5863f9146a-srv
+spec:
+  selector:
+    app: wizardly-bassi-5863f9146a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
